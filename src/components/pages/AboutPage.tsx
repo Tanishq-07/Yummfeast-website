@@ -64,8 +64,8 @@ export default function AboutPage() {
               </p>
               <p className="text-muted-foreground">
                 With a strong and growing distribution network across Bihar, Jharkhand, West Bengal and Uttar Pradesh, Yummfeast 
-                continues to reach more snack lovers every day. Behind the brand’s steady rise are four visionary directors — Mr. 
-                Manish Pansari, Mr. Ajay Pansari, Mr. Dipak Pansari, and Mr. Lakshman Pansari — whose leadership and passion for 
+                continues to reach more snack lovers every day. Behind the brand’s steady rise are two visionary directors — Mr. 
+                Manish Pansari and Mr. Apoorv Kumar Pansari — whose leadership and passion for 
                 quality are driving Yummfeast toward becoming a household name in the world of snacks.
               </p>
             </motion.div>
@@ -462,7 +462,13 @@ export default function AboutPage() {
                 role: "CEO & Managing Director",
                 image:
                   "/images/team/team1.jpeg",
-              }
+              },
+              {
+                name: "Mr. Apoorv Kumar Pansari",
+                role: "CEO & Managing Director",
+                image:
+                "/images/team/Formal photo.png",
+                }
             ].map((member, index) => (
               <motion.div
                 key={index}
